@@ -7,8 +7,8 @@
 |:-:|-|
 |Linguágem **C**|Desenvolvimento|
 |IDE| Embarcadero **Dev C++**|
-|[Draw.io](https://app.diagrams.net)| Desenha os *fluxogramas*|
-| Bloco de notas|*portugol* lógica|
+|[Draw.io](https://app.diagrams.net)| Desenhar o *fluxograma*|
+
 
 ## Como testar 
 - 1 clone este repositorio
